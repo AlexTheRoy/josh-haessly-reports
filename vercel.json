@@ -18,5 +18,20 @@
         { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
       ]
     }
+  ],
+  "redirects": [
+    { "source": "/JH-Campaign-Overview-Since-Launch-11-03-26", "destination": "/JH-Campaign-Overview-Since-Launch-12-01-26", "permanent": false },
+    { "source": "/JH-Campaign-Overview-Since-Launch-11-03-26.html", "destination": "/JH-Campaign-Overview-Since-Launch-12-01-26", "permanent": false },
+    { "source": "/JH-Home-Campaign-Performance-Since-Launch-11-03-26", "destination": "/JH-Home-Campaign-Performance-Since-Launch-12-01-26", "permanent": false },
+    { "source": "/JH-Home-Campaign-Performance-Since-Launch-11-03-26.html", "destination": "/JH-Home-Campaign-Performance-Since-Launch-12-01-26", "permanent": false },
+    { "source": "/JH-Monthly-Sales-by-Source-11-03-26", "destination": "/JH-Monthly-Sales-by-Source-12-01-26", "permanent": false },
+    { "source": "/JH-Monthly-Sales-by-Source-11-03-26.html", "destination": "/JH-Monthly-Sales-by-Source-12-01-26", "permanent": false },
+    { "source": "/JH-Source-ZIP-Sales-11-03-26", "destination": "/JH-Source-ZIP-Sales-12-01-26", "permanent": false },
+    { "source": "/JH-Source-ZIP-Sales-11-03-26.html", "destination": "/JH-Source-ZIP-Sales-12-01-26", "permanent": false },
+    { "source": "/JH-Inbound-Call-Review-11-03-26", "destination": "/JH-Inbound-Call-Review-12-01-26", "permanent": false },
+    { "source": "/JH-Inbound-Call-Review-11-03-26.html", "destination": "/JH-Inbound-Call-Review-12-01-26", "permanent": false },
+    { "source": "/JH-Inbound-Call-Review-11-17-26", "destination": "/JH-Inbound-Call-Review-12-01-26", "permanent": false },
+    { "source": "/JH-Inbound-Call-Review-11-17-26.html", "destination": "/JH-Inbound-Call-Review-12-01-26", "permanent": false },
+    { "source": "/JH-ZIP-Sales-11-03-26.csv", "destination": "/JH-ZIP-Sales-12-01-26.csv", "permanent": false }
   ]
 }
